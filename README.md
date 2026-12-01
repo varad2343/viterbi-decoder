@@ -1,5 +1,7 @@
 # viterbi-decoder
 
+![viterbi-decoder technical overview](docs/figure.jpg)
+
 Rate-1/2, constraint-length-7 convolutional code (generators 171/133 octal, the
 code used in 802.11a/g and many satellite links) with:
 
